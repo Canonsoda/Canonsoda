@@ -1,7 +1,7 @@
 <h1 align="center">Hey, I'm Aryan 👋</h1>
 
 <p align="center">
-  ECE undergrad • Full-Stack Developer • Competitive Programmer
+  ECE undergrad at BIT Mesra • Full-Stack &amp; Backend Developer • Open-source contributor at Open Food Facts
 </p>
 
 <p align="center">
@@ -13,37 +13,40 @@
 
 ### 🧑‍💻 About me
 
-- 🎓 B.Tech in Electronics & Communication Engineering (4th year)
-- 🔍 Building **[Job-Sniff](https://github.com/Canonsoda/Job-Sniff)** — an AI-powered resume screening platform for HR teams using Gemini, Meilisearch, and MERN
-- 💸 Also building **[BrokeBuddy](https://github.com/Canonsoda/BrokeBuddy)** — a full-stack loan tracking app with role-based dashboards, JWT + Google OAuth, and automated email reminders
-- 📈 Competitive programmer on Codeforces — grinding toward Specialist
-- 📚 Working through Striver's A2Z DSA sheet
-- 🎯 Open to software engineering internships
+- 🎓 B.Tech in Electronics &amp; Communication Engineering at BIT Mesra (2023 – 2027)
+- 🍊 Contributing to the **[Open Food Facts mobile app](https://github.com/openfoodfacts/smooth-app)** (Flutter / Dart)
+- ⚙️ I build full-stack and backend software in **TypeScript, Python, Go and JavaScript**
+- 🤖 Working with LLM APIs (Claude, Gemini) for agents and document parsing
+- 📈 Codeforces **Pupil** · 700+ DSA problems solved
 
 ---
 
-### 🛠️ Tech Stack
+### 🍊 Open Source: Open Food Facts (smooth-app)
 
-**Frontend**
-![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat&logo=tailwindcss&logoColor=white)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat&logo=vite&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
+Contributing to the official Open Food Facts mobile app since Nov 2026 ([my PRs](https://github.com/openfoodfacts/smooth-app/pulls?q=author%3ACanonsoda)).
 
-**Backend**
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=flat&logo=express&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white)
+**Merged**
+- [#8091](https://github.com/openfoodfacts/smooth-app/pull/8091) / [#8099](https://github.com/openfoodfacts/smooth-app/pull/8099): knowledge panel icons visible again on colored circles and in dark mode
+- [#8081](https://github.com/openfoodfacts/smooth-app/pull/8081): dark mode version of the Food Preferences illustration
+- [#8087](https://github.com/openfoodfacts/smooth-app/pull/8087): Nova score layout aligned with the other badges on product addition
+- [#8084](https://github.com/openfoodfacts/smooth-app/pull/8084): the "For me" score message is no longer cut off
 
-**AI & Search**
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![Gemini](https://img.shields.io/badge/Gemini_API-4285F4?style=flat&logo=google&logoColor=white)
-![Meilisearch](https://img.shields.io/badge/Meilisearch-FF5CAA?style=flat&logo=meilisearch&logoColor=white)
+**In review**
+- Dialog → bottom sheet migration ([#5868](https://github.com/openfoodfacts/smooth-app/issues/5868)): leaving product addition, stopping pending contributions, list management, food preferences reset…
+- A minimizable "uploading your edits" banner, readable sign-up error messages, a legible "packaging is complete" toggle
 
-**Auth & Tools**
-![JWT](https://img.shields.io/badge/JWT-000000?style=flat&logo=jsonwebtokens&logoColor=white)
-![Passport.js](https://img.shields.io/badge/Passport.js-34E27A?style=flat&logo=passport&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
+**Build &amp; CI**
+- Reported a broken Android build after two dependency bumps ([#8085](https://github.com/openfoodfacts/smooth-app/issues/8085)) and `pull_request_target` workflows failing under GitHub's new defaults ([#8086](https://github.com/openfoodfacts/smooth-app/issues/8086))
+
+---
+
+### 💼 Experience
+
+**Software Development Engineer Intern · HimAI Labs** (Mar 2026 – Apr 2026)
+Python, FastAPI, SQLAlchemy, LLM APIs
+- Data layer of a pharmacy ERP with SQLAlchemy (SQLite, PostgreSQL support)
+- JWT authentication on the OAuth2 password flow, role-based access
+- AI invoice parsing: pdfplumber + Tesseract OCR, then Claude / Gemini to structured JSON that auto-fills purchase entries
 
 ---
 
@@ -51,8 +54,45 @@
 
 | Project | Description | Stack |
 |--------|-------------|-------|
-| [🔍 Job-Sniff](https://github.com/Canonsoda/Job-Sniff) | HR platform to upload, parse & rank resumes using AI — Gemini-powered parsing, Meilisearch for smart filtering | React, Node, Python, Gemini, Meilisearch |
-| [💸 BrokeBuddy](https://github.com/Canonsoda/BrokeBuddy) | Loan tracking app with role-based dashboards, JWT + Google OAuth, and cron-based email reminders | React, Node, MongoDB |
+| [🧠 Vyuha AI](https://github.com/Canonsoda/vyuha-ai) | AI agent orchestrator: a planner splits a goal into a task graph, agents run in parallel, a validator requests revisions, live progress on a React Flow graph | Next.js, TypeScript, Go, gRPC, Kafka, Redis |
+| [🔍 JobSniff](https://github.com/Canonsoda/Job-Sniff) ([live](https://job-sniff.onrender.com/)) | AI recruitment platform with typo-tolerant, skill-based candidate search and AI resume summaries | React, Node.js, MongoDB, Elasticsearch, Gemini |
+| [💸 BrokeBuddy](https://github.com/Canonsoda/BrokeBuddy) ([live](https://brokebuddy.onrender.com/)) | Peer-to-peer lending app with lender/borrower dashboards, JWT + Google OAuth and automated repayment reminders | React, Node.js, Express, MongoDB |
+
+---
+
+### 🛠️ Tech Stack
+
+**Languages**
+![C++](https://img.shields.io/badge/C++-00599C?style=flat&logo=cplusplus&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![Go](https://img.shields.io/badge/Go-00ADD8?style=flat&logo=go&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat&logo=dart&logoColor=white)
+
+**Backend**
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=flat&logo=express&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
+![gRPC](https://img.shields.io/badge/gRPC-244C5A?style=flat&logo=grpc&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat&logo=redis&logoColor=white)
+![Elasticsearch](https://img.shields.io/badge/Elasticsearch-005571?style=flat&logo=elasticsearch&logoColor=white)
+
+**Frontend &amp; Mobile**
+![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=nextdotjs&logoColor=white)
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat&logo=flutter&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat&logo=tailwindcss&logoColor=white)
+
+**AI &amp; Tools**
+![Claude](https://img.shields.io/badge/Claude_API-D97757?style=flat&logo=anthropic&logoColor=white)
+![Gemini](https://img.shields.io/badge/Gemini_API-4285F4?style=flat&logo=google&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
+![Kafka](https://img.shields.io/badge/Kafka-231F20?style=flat&logo=apachekafka&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat&logo=githubactions&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
 
 ---
 
@@ -65,10 +105,12 @@
 
 ---
 
-### 🏆 Codeforces
+### 🏆 Achievements
 
-- 🟦 **Pupil** on Codeforces
-- Solved 500+ problems on Leetcode
+- 🟩 **Codeforces Pupil** (1300+) · global rank 2550 in Educational Codeforces Round 1034 (Div. 3)
+- 🧩 700+ DSA problems solved, including 98 Hard on LeetCode · LeetCode contest rating 1550
+- 📅 LeetCode 365 Days badge (2026)
+- ✅ HackerRank certified: Software Engineer and Software Engineer Intern
 
 ---
 
