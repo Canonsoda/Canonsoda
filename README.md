@@ -1,4 +1,4 @@
-<h1 align="center">Hey, I'm Aryan 👋</h1>
+<h1 align="center">Hey, I'm Aryan</h1>
 
 <p align="center">
   <b>ECE undergrad at BIT Mesra</b> • Full-stack &amp; backend developer • Open-source contributor at <b>Open Food Facts</b>
