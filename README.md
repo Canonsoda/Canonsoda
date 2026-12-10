@@ -25,15 +25,20 @@
 
 Contributing to the official Open Food Facts mobile app since Nov 2026 ([my PRs](https://github.com/openfoodfacts/smooth-app/pulls?q=author%3ACanonsoda)).
 
-**Merged**
+**Merged** (11 PRs)
+- [#8130](https://github.com/openfoodfacts/smooth-app/pull/8130): the NOVA / Green-Score / Nutri-Score links of the knowledge panels open the in-app guides ([#6942](https://github.com/openfoodfacts/smooth-app/issues/6942))
+- [#8125](https://github.com/openfoodfacts/smooth-app/pull/8125): personal choices in the "For me" tab for cosmetics, pet food and other products ([#7745](https://github.com/openfoodfacts/smooth-app/issues/7745))
+- [#8133](https://github.com/openfoodfacts/smooth-app/pull/8133): prices: "Infinity", "NaN" or "1e3" are no longer accepted as amounts (bug I found in the code)
+- [#8107](https://github.com/openfoodfacts/smooth-app/pull/8107) / [#8111](https://github.com/openfoodfacts/smooth-app/pull/8111) / [#8113](https://github.com/openfoodfacts/smooth-app/pull/8113): dialog → bottom sheet migration ([#5868](https://github.com/openfoodfacts/smooth-app/issues/5868)): stopping a pending contribution, food preferences reset, emptying a list…
 - [#8091](https://github.com/openfoodfacts/smooth-app/pull/8091) / [#8099](https://github.com/openfoodfacts/smooth-app/pull/8099): knowledge panel icons visible again on colored circles and in dark mode
 - [#8081](https://github.com/openfoodfacts/smooth-app/pull/8081): dark mode version of the Food Preferences illustration
 - [#8087](https://github.com/openfoodfacts/smooth-app/pull/8087): Nova score layout aligned with the other badges on product addition
 - [#8084](https://github.com/openfoodfacts/smooth-app/pull/8084): the "For me" score message is no longer cut off
 
 **In review**
-- Dialog → bottom sheet migration ([#5868](https://github.com/openfoodfacts/smooth-app/issues/5868)): leaving product addition, stopping pending contributions, list management, food preferences reset…
-- A minimizable "uploading your edits" banner, readable sign-up error messages, a legible "packaging is complete" toggle
+- Report an issue with a product property to Nutri-Patrol ([#7124](https://github.com/openfoodfacts/smooth-app/issues/7124)), settings search analytics ([#6972](https://github.com/openfoodfacts/smooth-app/issues/6972))
+- Memory leak fixes (controllers never disposed), more bottom sheets for [#5868](https://github.com/openfoodfacts/smooth-app/issues/5868), a minimizable "uploading your edits" banner, readable sign-up errors
+- [openfoodfacts-dart#1330](https://github.com/openfoodfacts/openfoodfacts-dart/pull/1330): Search-a-licious taxonomy names, to fix the brands autocomplete
 
 **Build &amp; CI**
 - Reported a broken Android build after two dependency bumps ([#8085](https://github.com/openfoodfacts/smooth-app/issues/8085)) and `pull_request_target` workflows failing under GitHub's new defaults ([#8086](https://github.com/openfoodfacts/smooth-app/issues/8086))
