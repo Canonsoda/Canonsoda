@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/openfoodfacts/smooth-app/pulls?q=is%3Apr+author%3ACanonsoda+is%3Amerged"><img src="https://img.shields.io/badge/Open_Food_Facts-11_PRs_merged-FF8714?style=for-the-badge&logo=github&logoColor=white" alt="11 PRs merged at Open Food Facts"/></a>
+  <a href="https://github.com/openfoodfacts/smooth-app/pulls?q=is%3Apr+author%3ACanonsoda+is%3Amerged"><img src="https://img.shields.io/badge/Open_Food_Facts-18_PRs_merged-FF8714?style=for-the-badge&logo=github&logoColor=white" alt="18 PRs merged at Open Food Facts"/></a>
   <img src="https://img.shields.io/badge/Codeforces-Pupil-77FF77?style=for-the-badge&logo=codeforces&logoColor=white" alt="Codeforces Pupil"/>
 </p>
 
@@ -30,14 +30,16 @@
 
 I contribute to the official **[Open Food Facts mobile app](https://github.com/openfoodfacts/smooth-app)** (Flutter / Dart): scan a food product to see its Nutri-Score, NOVA group and Green-Score ([all my PRs](https://github.com/openfoodfacts/smooth-app/pulls?q=author%3ACanonsoda)).
 
-> **11 PRs merged** · features with unit tests · bugs found by reading the code · dark mode &amp; design consistency · a fix in the [openfoodfacts-dart](https://github.com/openfoodfacts/openfoodfacts-dart) library
+> **18 PRs merged** · features with unit tests · bugs found by reading the code · dark mode &amp; design consistency · a fix in the [openfoodfacts-dart](https://github.com/openfoodfacts/openfoodfacts-dart) library
 
 <details open>
 <summary><b>✨ Features</b></summary>
 
+- [#8131](https://github.com/openfoodfacts/smooth-app/pull/8131): report a wrong product property to Nutri-Patrol, the first Nutri-Patrol integration in the app ([#7124](https://github.com/openfoodfacts/smooth-app/issues/7124))
+- [#8146](https://github.com/openfoodfacts/smooth-app/pull/8146): nudge to set your preferences on the "For me" tab of cosmetics, pet food and other products ([#8144](https://github.com/openfoodfacts/smooth-app/issues/8144), opened and merged the same day)
 - [#8130](https://github.com/openfoodfacts/smooth-app/pull/8130): the NOVA / Green-Score / Nutri-Score links of the knowledge panels open the in-app guides ([#6942](https://github.com/openfoodfacts/smooth-app/issues/6942))
 - [#8125](https://github.com/openfoodfacts/smooth-app/pull/8125): personal choices in the "For me" tab for cosmetics, pet food and other products ([#7745](https://github.com/openfoodfacts/smooth-app/issues/7745))
-- [#8107](https://github.com/openfoodfacts/smooth-app/pull/8107) · [#8111](https://github.com/openfoodfacts/smooth-app/pull/8111) · [#8113](https://github.com/openfoodfacts/smooth-app/pull/8113): dialog → bottom sheet migration ([#5868](https://github.com/openfoodfacts/smooth-app/issues/5868)): pending contributions, food preferences reset, list management
+- [#8107](https://github.com/openfoodfacts/smooth-app/pull/8107) · [#8111](https://github.com/openfoodfacts/smooth-app/pull/8111) · [#8113](https://github.com/openfoodfacts/smooth-app/pull/8113) · [#8088](https://github.com/openfoodfacts/smooth-app/pull/8088): dialog → bottom sheet migration ([#5868](https://github.com/openfoodfacts/smooth-app/issues/5868)): pending contributions, food preferences reset, list management, leaving product addition
 
 </details>
 
@@ -45,7 +47,9 @@ I contribute to the official **[Open Food Facts mobile app](https://github.com/o
 <summary><b>🐛 Bugs I found in the code</b></summary>
 
 - [#8133](https://github.com/openfoodfacts/smooth-app/pull/8133): price amounts accepted "Infinity", "NaN" or "1e3"
-- Memory leaks and crashes on closed screens: controllers never disposed, `setState` after `dispose` (in review, with regression tests)
+- [#8139](https://github.com/openfoodfacts/smooth-app/pull/8139): controllers and focus nodes never disposed on 12 screens (memory leaks)
+- [#8143](https://github.com/openfoodfacts/smooth-app/pull/8143): `setState` after `dispose` on closed screens, and a `LateInitializationError` in the Rive animation
+- [#8134](https://github.com/openfoodfacts/smooth-app/pull/8134): the portion calculator added its listener again instead of removing it
 
 </details>
 
@@ -53,6 +57,7 @@ I contribute to the official **[Open Food Facts mobile app](https://github.com/o
 <summary><b>🎨 Design &amp; dark mode</b></summary>
 
 - [#8091](https://github.com/openfoodfacts/smooth-app/pull/8091) · [#8099](https://github.com/openfoodfacts/smooth-app/pull/8099): knowledge panel icons visible again on colored circles and in dark mode
+- [#8106](https://github.com/openfoodfacts/smooth-app/pull/8106): legible "packaging is complete" toggle in dark mode
 - [#8081](https://github.com/openfoodfacts/smooth-app/pull/8081): dark mode version of the Food Preferences illustration
 - [#8087](https://github.com/openfoodfacts/smooth-app/pull/8087): Nova score layout aligned with the other badges on product addition
 - [#8084](https://github.com/openfoodfacts/smooth-app/pull/8084): the "For me" score message is no longer cut off
@@ -62,9 +67,10 @@ I contribute to the official **[Open Food Facts mobile app](https://github.com/o
 <details>
 <summary><b>🔍 In review &amp; other contributions</b></summary>
 
-- Report an issue with a product property to Nutri-Patrol ([#7124](https://github.com/openfoodfacts/smooth-app/issues/7124)), settings search analytics ([#6972](https://github.com/openfoodfacts/smooth-app/issues/6972))
+- Translatable texts and nutrient names on the side by side comparison ([#8161](https://github.com/openfoodfacts/smooth-app/pull/8161), approved), settings search analytics ([#8135](https://github.com/openfoodfacts/smooth-app/pull/8135))
+- More bottom sheets for [#5868](https://github.com/openfoodfacts/smooth-app/issues/5868), a minimizable "uploading your edits" banner, readable sign-up errors
 - [openfoodfacts-dart#1330](https://github.com/openfoodfacts/openfoodfacts-dart/pull/1330): Search-a-licious taxonomy names, to fix the brands autocomplete
-- Reported a broken Android build after two dependency bumps ([#8085](https://github.com/openfoodfacts/smooth-app/issues/8085)) and `pull_request_target` workflows failing under GitHub's new defaults ([#8086](https://github.com/openfoodfacts/smooth-app/issues/8086))
+- Reported `pull_request_target` workflows failing under GitHub's new defaults ([#8086](https://github.com/openfoodfacts/smooth-app/issues/8086))
 
 </details>
 
