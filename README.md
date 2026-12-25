@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/openfoodfacts/smooth-app/pulls?q=is%3Apr+author%3ACanonsoda+is%3Amerged"><img src="https://img.shields.io/badge/Open_Food_Facts-18_PRs_merged-FF8714?style=for-the-badge&logo=github&logoColor=white" alt="18 PRs merged at Open Food Facts"/></a>
+  <a href="https://github.com/openfoodfacts/smooth-app/pulls?q=is%3Apr+author%3ACanonsoda+is%3Amerged"><img src="https://img.shields.io/badge/Open_Food_Facts-20_PRs_merged-FF8714?style=for-the-badge&logo=github&logoColor=white" alt="20 PRs merged at Open Food Facts"/></a>
   <img src="https://img.shields.io/badge/Codeforces-Pupil-77FF77?style=for-the-badge&logo=codeforces&logoColor=white" alt="Codeforces Pupil"/>
 </p>
 
@@ -30,7 +30,7 @@
 
 I contribute to the official **[Open Food Facts mobile app](https://github.com/openfoodfacts/smooth-app)** (Flutter / Dart): scan a food product to see its Nutri-Score, NOVA group and Green-Score ([all my PRs](https://github.com/openfoodfacts/smooth-app/pulls?q=author%3ACanonsoda)).
 
-> **18 PRs merged** · features with unit tests · bugs found by reading the code · dark mode &amp; design consistency · a fix in the [openfoodfacts-dart](https://github.com/openfoodfacts/openfoodfacts-dart) library
+> **20 PRs merged** · features with unit tests · bugs found by reading the code · dark mode &amp; design consistency · a fix in the [openfoodfacts-dart](https://github.com/openfoodfacts/openfoodfacts-dart) library
 
 <details open>
 <summary><b>✨ Features</b></summary>
@@ -39,7 +39,7 @@ I contribute to the official **[Open Food Facts mobile app](https://github.com/o
 - [#8146](https://github.com/openfoodfacts/smooth-app/pull/8146): nudge to set your preferences on the "For me" tab of cosmetics, pet food and other products ([#8144](https://github.com/openfoodfacts/smooth-app/issues/8144), opened and merged the same day)
 - [#8130](https://github.com/openfoodfacts/smooth-app/pull/8130): the NOVA / Green-Score / Nutri-Score links of the knowledge panels open the in-app guides ([#6942](https://github.com/openfoodfacts/smooth-app/issues/6942))
 - [#8125](https://github.com/openfoodfacts/smooth-app/pull/8125): personal choices in the "For me" tab for cosmetics, pet food and other products ([#7745](https://github.com/openfoodfacts/smooth-app/issues/7745))
-- [#8107](https://github.com/openfoodfacts/smooth-app/pull/8107) · [#8111](https://github.com/openfoodfacts/smooth-app/pull/8111) · [#8113](https://github.com/openfoodfacts/smooth-app/pull/8113) · [#8088](https://github.com/openfoodfacts/smooth-app/pull/8088): dialog → bottom sheet migration ([#5868](https://github.com/openfoodfacts/smooth-app/issues/5868)): pending contributions, food preferences reset, list management, leaving product addition
+- [#8107](https://github.com/openfoodfacts/smooth-app/pull/8107) · [#8111](https://github.com/openfoodfacts/smooth-app/pull/8111) · [#8113](https://github.com/openfoodfacts/smooth-app/pull/8113) · [#8088](https://github.com/openfoodfacts/smooth-app/pull/8088) · [#8115](https://github.com/openfoodfacts/smooth-app/pull/8115): dialog → bottom sheet migration ([#5868](https://github.com/openfoodfacts/smooth-app/issues/5868)): pending contributions, food preferences reset, list management, leaving product addition
 
 </details>
 
@@ -67,7 +67,7 @@ I contribute to the official **[Open Food Facts mobile app](https://github.com/o
 <details>
 <summary><b>🔍 In review &amp; other contributions</b></summary>
 
-- Translatable texts and nutrient names on the side by side comparison ([#8161](https://github.com/openfoodfacts/smooth-app/pull/8161), approved), settings search analytics ([#8135](https://github.com/openfoodfacts/smooth-app/pull/8135))
+- Translatable texts and nutrient names on the side by side comparison ([#8161](https://github.com/openfoodfacts/smooth-app/pull/8161), merged), settings search analytics ([#8135](https://github.com/openfoodfacts/smooth-app/pull/8135))
 - More bottom sheets for [#5868](https://github.com/openfoodfacts/smooth-app/issues/5868), a minimizable "uploading your edits" banner, readable sign-up errors
 - [openfoodfacts-dart#1330](https://github.com/openfoodfacts/openfoodfacts-dart/pull/1330): Search-a-licious taxonomy names, to fix the brands autocomplete
 - Reported `pull_request_target` workflows failing under GitHub's new defaults ([#8086](https://github.com/openfoodfacts/smooth-app/issues/8086))
